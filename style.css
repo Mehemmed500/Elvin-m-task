@@ -1,0 +1,291 @@
+html, body  {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+nav {
+    margin-top: 60px;
+    border-bottom: 1px solid black;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    position: relative;
+    bottom: 18px;
+}
+nav ul li {
+    list-style: none;
+}
+nav ul li a{
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+.gamingg {
+    width: fit-content;
+    height: fit-content;
+    position: relative;
+    margin-left: 45px;
+    bottom: 77px;
+}
+.gamingg h2 {
+    font-family: lobster, cursive;
+    text-decoration: wavy;
+}
+.social-media {
+    position: relative;
+    left: 1300px;
+    bottom: 120px;
+}
+.social-media a.f {
+    margin-right: 15px;
+}
+.social-media a.t {
+    margin-right: 10px;
+}
+.social-media a.i {
+    margin-left: 5px;
+}
+.categories h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 42px;
+}
+.categories {
+    margin-left: 60px;
+    position: relative;
+    bottom: 60px;
+}
+.food-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.food-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 170px;
+    border-radius: 30px;
+}
+.breakfast {
+    background: linear-gradient(to bottom, #FFFF, #ffff8e);
+}
+.vegan {
+    background: linear-gradient(to bottom, #FFFF, #92db7a);
+}
+.meat {
+    background: linear-gradient(to bottom, #FFFF, #ffa8d2);
+}
+.dessert {
+    background: linear-gradient(to bottom, #FFFF, #ffb347);
+}
+.lunch {
+    background: linear-gradient(to bottom, #FFFF, #8e968d);
+}
+.chocolate {
+    background: linear-gradient(to bottom, #FFFF, #d3b8ee);
+}
+.button {
+    position: relative;
+    left: 1300px;
+    bottom: 117px;
+}
+.button-card a.h4 {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.button-card a {
+    text-decoration: none;
+    color: black;
+}
+.button-card {
+    background: linear-gradient(to bottom, #FFFF, #5680ff);
+    width: 160px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+}
+.basliq {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+.basliq h1 {
+    font-family: Inter, sans-serif;
+    font-size: 50px;
+}
+.melumat {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 40px;
+}
+.melumat h5 {
+    text-align: center;
+    font-family: Inter, sans-serif;
+    color: gray;
+}
+.food-container2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+.food-card2 {
+    width: 250px;
+    height: 280px;
+    border-radius: 25px;
+    background: linear-gradient(to bottom, #FFFF, #ffb570);
+    display: flex;
+    justify-content: center;
+}
+.food-card2 img {
+    border-radius: 25px;
+}
+.adlar {
+    font-family: Inter, sans-serif;
+    font-size: 18px;
+}
+.burger {
+    position: relative;
+    left: 125px;
+    bottom: 460px;
+}
+.fresh {
+    position: relative;
+    bottom: 520px;
+    left: 467.5px;
+}
+.strawberry {
+    position: relative;
+    bottom: 580px;
+    left: 830px;
+}
+.mimoza {
+    position: relative;
+    bottom: 640px;
+    left: 1190px;
+}
+.chicken {
+    position: relative;
+    left: 125px;
+    bottom: 323px;
+}
+.fruity {
+    position: relative;
+    bottom: 383px;
+    left: 474px;
+}
+.pot {
+    position: relative;
+    bottom: 443px;
+    left: 823px;
+}
+.creamy {
+    position: relative;
+    bottom: 503px;
+    left: 1175px;
+}
+.subscribe-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 380px;
+}
+.subscribe-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 1000px;
+    height: 400px;
+    background: linear-gradient(to bottom, #f2f2f2, #ffb570);
+    border-radius: 30px;
+}
+.subscribe-card input {
+    font-size: 25px;
+    border-radius: 18px;
+    height: 50px;
+}
+.text {
+    font-family: Inter, sans-serif;
+    position: relative;
+    bottom: 100px;
+}
+.text h1 {
+    text-align: center;
+}
+.text h5 {
+    color: gray;
+    text-align: center;
+}
+.input input {
+    position: relative;
+    bottom: 530px;
+    left: 550px;
+    font-size: 35px;
+    border-radius: 20px;
+    height: 70px;
+}
+.input button {
+    position: relative;
+    bottom: 537.5px;
+    left: 420px;
+    font-size: 15px;
+    border-radius: 20px;
+    height: 55px;
+    width: 120px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.png {
+    position: relative;
+    bottom: 636px;
+    left: 290px;
+}
+.nav2 {
+    display: flex;
+    justify-content: right;
+    position: relative;
+    right: 50px;
+}
+footer {
+    margin-top: -500px;
+}
+.footer-name {
+    position: relative;
+    margin-left: 40px;
+    top: 90px;
+}
+.footer-name h2 {
+    font-family: cursive;
+}
+.footer-melumat {
+    position: relative;
+    top: 90px;
+    margin-left: 40px;
+    font-family: Inter, sans-serif;
+}
+.footer-melumat h5 {
+    color: gray;
+}
+.social-media2 {
+    display: flex;
+    justify-content: right;
+    position: relative;
+    margin-right: 90px;
+    top: 70px;
+}
